@@ -1,0 +1,17 @@
+node_modules
+
+dist
+
+.env
+
+.vercel
+
+.DS_Store
+
+# Legacy build output (older template)
+server/public
+
+# Local overrides
+vite.config.ts.*
+
+*.tar.gz
